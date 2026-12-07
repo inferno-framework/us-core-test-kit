@@ -7177,10 +7177,6 @@
         "type": "warning"
       },
       {
-        "message": "Coverage/045cd87a-9f41-4d7f-8eab-2be79ef8ecb3: Coverage.type.coding[0].system: A definition for CodeSystem 'https://nahdo.org/sopt' could not be found, so the code cannot be validated",
-        "type": "warning"
-      },
-      {
         "message": "Coverage/045cd87a-9f41-4d7f-8eab-2be79ef8ecb3: Coverage: Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)",
         "type": "warning"
       }
