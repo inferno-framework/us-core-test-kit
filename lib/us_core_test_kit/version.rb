@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
 module USCoreTestKit
-  VERSION = '1.2.0'
-  LAST_UPDATED = '2026-10-27'
+  VERSION = '1.2.1'
+  LAST_UPDATED = '2026-12-08'
 end
