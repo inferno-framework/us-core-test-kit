@@ -9087,10 +9087,6 @@
       },
       {
         "type": "warning",
-        "message": "Encounter/<UUID>: Encounter.type[0].coding[0].code: Unknown Code '99211' in the CodeSystem 'http://www.ama-assn.org/go/cpt' version '2027-1' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment"
-      },
-      {
-        "type": "warning",
         "message": "Encounter/<UUID>: Encounter.type[0].coding[0]: The concept '394701000' has a status of inactive and its use should be reviewed"
       },
       {
